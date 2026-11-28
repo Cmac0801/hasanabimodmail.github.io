@@ -21,5 +21,5 @@ In addition, the bot stores:
 * User IDs tied to snippets are stored until the snippet is deleted
 
 ## Data access and deletion requests
-To request access to your data or for your data to be deleted, please contact following user(s) on discord:
+To request access to your data or for your data to be deleted, please contact following user on discord:
 @cmac_
